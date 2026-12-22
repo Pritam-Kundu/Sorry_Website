@@ -1,0 +1,394 @@
+:root {
+  color-scheme: light;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #57454b;
+  background: #fff7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --rose: #d97683;
+  --deep-rose: #b95d6d;
+  --soft-rose: #fff0ef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 18%, #ffe9e6 0, transparent 29%),
+    radial-gradient(ellipse at 88% 82%, #f5eafa 0, transparent 30%),
+    #fffaf8;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  padding: 48px 20px 30px;
+}
+
+.apology-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 470px);
+  padding: 38px 48px 30px;
+  border: 1px solid rgb(217 118 131 / 13%);
+  border-radius: 30px;
+  background: rgb(255 255 255 / 88%);
+  box-shadow: 0 22px 65px rgb(143 93 105 / 11%), 0 3px 12px rgb(143 93 105 / 5%);
+  text-align: center;
+  animation: card-arrive 700ms cubic-bezier(.2, .75, .3, 1) both;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--deep-rose);
+  font-size: .73rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  padding: 0 4px;
+  color: #e7aa81;
+}
+
+.animal-scene {
+  position: relative;
+  display: flex;
+  height: 150px;
+  align-items: end;
+  justify-content: center;
+  gap: 5px;
+  margin: 13px auto 4px;
+}
+
+.animal {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  font-size: 5.5rem;
+  line-height: 1;
+  filter: drop-shadow(0 7px 5px rgb(91 62 70 / 10%));
+  animation: bob 2.8s ease-in-out infinite;
+}
+
+.bear {
+  animation-delay: 350ms;
+}
+
+.scene-heart {
+  z-index: 2;
+  margin: 0 -19px 56px;
+  color: #e8838d;
+  font-size: 1.35rem;
+  animation: heartbeat 1.6s ease-in-out infinite;
+}
+
+.sparkle {
+  position: absolute;
+  color: #e9b579;
+  font-size: 1.35rem;
+}
+
+.sparkle-left {
+  top: 26px;
+  left: 23%;
+}
+
+.sparkle-right {
+  top: 47px;
+  right: 20%;
+  color: #d6a8ce;
+}
+
+.small-intro {
+  margin: 8px 0 7px;
+  color: #9c858b;
+  font-size: .83rem;
+  letter-spacing: .03em;
+}
+
+h1 {
+  margin: 0;
+  color: #58444b;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.6rem, 11vw, 3.45rem);
+  font-weight: 500;
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+
+h1 span {
+  color: var(--rose);
+  font-style: italic;
+}
+
+.message {
+  max-width: 335px;
+  margin: 19px auto 17px;
+  color: #76656a;
+  font-size: .97rem;
+  line-height: 1.75;
+}
+
+.note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 0 0 20px;
+  padding: 11px 14px;
+  border-radius: 13px;
+  background: #fff7f3;
+}
+
+.note-icon {
+  font-size: 1.15rem;
+}
+
+.note p {
+  margin: 0;
+  color: #98747a;
+  font-size: .83rem;
+}
+
+.response-question {
+  margin: 20px 0 11px;
+  color: #80636a;
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+.response-options {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.response-button {
+  min-width: 96px;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--rose);
+  box-shadow: 0 5px 13px rgb(217 118 131 / 23%);
+  color: white;
+  cursor: pointer;
+  font-size: .9rem;
+  font-weight: 700;
+  transition: background 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+}
+
+.response-button--no {
+  border: 1px solid #e6c6ca;
+  background: #fff;
+  box-shadow: none;
+  color: var(--deep-rose);
+}
+
+.response-button:hover {
+  transform: translateY(-2px);
+  background: var(--deep-rose);
+  box-shadow: 0 8px 18px rgb(217 118 131 / 30%);
+}
+
+.response-button--no:hover {
+  background: #fff4f3;
+  box-shadow: 0 5px 13px rgb(217 118 131 / 12%);
+}
+
+.response-button[aria-pressed="true"] {
+  background: var(--deep-rose);
+  box-shadow: 0 0 0 3px #f7dfe2;
+  color: white;
+}
+
+.response-button--no[aria-pressed="true"] {
+  border-color: #d7b4ba;
+  background: #f9eded;
+  box-shadow: 0 0 0 3px #f7e9eb;
+  color: var(--deep-rose);
+}
+
+.response-button:focus-visible {
+  outline: 3px solid #edc0c6;
+  outline-offset: 4px;
+}
+
+.response-message {
+  min-height: 2.8em;
+  margin: 12px auto 0;
+  max-width: 335px;
+  color: var(--deep-rose);
+  font-size: .86rem;
+  line-height: 1.55;
+}
+
+.response-message:not(:empty) {
+  padding: 9px 13px;
+  border-radius: 12px;
+  background: #fff7f3;
+}
+
+.response-message[data-choice="yes"] {
+  background: #fff1f0;
+}
+
+.signature {
+  margin: 12px 0 0;
+  color: #a48e93;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: .92rem;
+  font-style: italic;
+}
+
+.signature span {
+  color: var(--rose);
+}
+
+.footer-note {
+  margin: 0;
+  color: #ad979c;
+  font-size: .72rem;
+  letter-spacing: .06em;
+}
+
+.floating-heart {
+  position: absolute;
+  color: #e7b6bc;
+  font-size: 2.3rem;
+  opacity: .48;
+  animation: drift 5s ease-in-out infinite;
+}
+
+.heart-one {
+  top: 16%;
+  left: 14%;
+}
+
+.heart-two {
+  top: 25%;
+  right: 14%;
+  color: #d8c0dc;
+  font-size: 1.8rem;
+  animation-delay: -2s;
+}
+
+.heart-three {
+  right: 19%;
+  bottom: 15%;
+  font-size: 1.5rem;
+  animation-delay: -3.2s;
+}
+
+@keyframes card-arrive {
+  from {
+    transform: translateY(14px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes bob {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+
+  50% {
+    transform: translateY(-6px) rotate(2deg);
+  }
+}
+
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  12% {
+    transform: scale(1.2);
+  }
+
+  24% {
+    transform: scale(1);
+  }
+
+  36% {
+    transform: scale(1.15);
+  }
+}
+
+@keyframes drift {
+  0%, 100% {
+    transform: translateY(0) rotate(-8deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(8deg);
+  }
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 25px 14px 45px;
+  }
+
+  .apology-card {
+    padding: 31px 25px 24px;
+    border-radius: 25px;
+  }
+
+  .animal-scene {
+    height: 132px;
+  }
+
+  .animal {
+    font-size: 4.8rem;
+  }
+
+  .scene-heart {
+    margin-bottom: 48px;
+  }
+
+  .heart-one {
+    top: 5%;
+    left: 5%;
+  }
+
+  .heart-two {
+    top: 8%;
+    right: 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
