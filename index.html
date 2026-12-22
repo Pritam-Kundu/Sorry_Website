@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff7f5">
+    <meta name="description" content="A little apology, delivered with love.">
+    <title>A little note for you</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <div class="floating-heart heart-one" aria-hidden="true">♡</div>
+      <div class="floating-heart heart-two" aria-hidden="true">♡</div>
+      <div class="floating-heart heart-three" aria-hidden="true">♡</div>
+
+      <article class="apology-card">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> a little note for you <span aria-hidden="true">✦</span></p>
+
+        <div class="animal-scene" aria-label="A bunny and bear sharing a heart" role="img">
+          <span class="sparkle sparkle-left" aria-hidden="true">✧</span>
+          <span class="animal bunny" aria-hidden="true">🐰</span>
+          <span class="scene-heart" aria-hidden="true">♥</span>
+          <span class="animal bear" aria-hidden="true">🐻</span>
+          <span class="sparkle sparkle-right" aria-hidden="true">✧</span>
+        </div>
+
+        <p class="small-intro">from someone who cares about you a lot</p>
+        <h1>I'm really<br><span>sorry.</span></h1>
+        <p class="message">
+          I know I made a mistake, and I never wanted to hurt you.
+          You mean so much to me. I’m going to do my best to listen,
+          learn, and make things right — one little step at a time.
+        </p>
+
+        <div class="note">
+          <span class="note-icon" aria-hidden="true">🌷</span>
+          <p>Take all the time you need. You deserve that.</p>
+        </div>
+
+        <h2 class="response-question">Have you forgiven me?</h2>
+        <div class="response-options" role="group" aria-label="Your response">
+          <button class="response-button" id="yes-button" type="button" aria-pressed="false" aria-describedby="response-message">
+            Yes
+          </button>
+          <button class="response-button response-button--no" id="no-button" type="button" aria-pressed="false" aria-describedby="response-message">
+            No
+          </button>
+        </div>
+        <p class="response-message" id="response-message" aria-live="polite" role="status"></p>
+
+        <p class="signature">with a little hope, <span aria-hidden="true">♡</span></p>
+      </article>
+
+      <p class="footer-note">made with care, just for you</p>
+    </main>
+  </body>
+</html>
